@@ -1,3 +1,5 @@
+> **Fork note:** This is a fork of [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock), kept by Victor (victor-7-ops) for reference as an OSINT/username-search tool.
+
 <p align=center>
 
   <img src="https://user-images.githubusercontent.com/27065646/53551960-ae4dff80-3b3a-11e9-9075-cef786c69364.png"/>
